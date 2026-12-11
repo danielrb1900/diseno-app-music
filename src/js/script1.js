@@ -17,6 +17,10 @@ const inputEmailInicio = document.getElementById("input-email-inicio");
 const inputPassInicio = document.getElementById("input-pass-inicio");
 const exitoInicio = document.getElementById("inicio-exito");
 
+// Audios
+const audioExito = document.getElementById("audio-exito");
+const audioFallido = document.getElementById("audio-fallido")
+
 // Validación del formulario de registro
 if (formulario) {
   formulario.addEventListener("submit", (ev) => {
@@ -33,6 +37,13 @@ if (formulario) {
     if (exito) {
       exito.hidden = Boolean(primerError);
       exito.textContent = primerError ? "" : "Registro completado correctamente.";
+
+      console.log("todo ha ido bien");
+      
+      // Si todo ha ido bien, se reproduce el audio.
+      audioExito.play();
+    } else { // PROBAR SI FUNCIONA
+      audioFallido.play();
     }
 
     if (primerError) {
@@ -55,6 +66,13 @@ if (formularioInicioSesion) {
     if (exitoInicio) {
       exitoInicio.hidden = Boolean(primerError);
       exitoInicio.textContent = primerError ? "" : "Sesión iniciada correctamente.";
+
+      console.log("todo ha ido bien");
+      
+      // Si todo ha ido bien, se reproduce el audio.
+      audioExito.play();
+    } else { // PROBAR SI FUNCIONA
+      audioFallido.play();
     }
 
     if (primerError) {
@@ -74,6 +92,8 @@ function crearError(id, texto, input) {
   input.classList.add("is-invalid");
   input.setAttribute("aria-invalid", "true");
   input.insertAdjacentElement("afterend", mensajeError);
+
+  // audioFallido.play();
 }
 
 function limpiarError(id, input) {
