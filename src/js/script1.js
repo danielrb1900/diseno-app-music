@@ -37,18 +37,15 @@ if (formulario) {
     if (exito) {
       exito.hidden = Boolean(primerError);
       exito.textContent = primerError ? "" : "Registro completado correctamente.";
-
-      console.log("todo ha ido bien");
-      
-      // Si todo ha ido bien, se reproduce el audio.
-      audioExito.play();
-    } else { // PROBAR SI FUNCIONA
-      audioFallido.play();
     }
 
     if (primerError) {
+      audioFallido.play();
       primerError.focus();
+    } else {
+      audioExito.play();
     }
+    
   });
 }
 
@@ -66,17 +63,13 @@ if (formularioInicioSesion) {
     if (exitoInicio) {
       exitoInicio.hidden = Boolean(primerError);
       exitoInicio.textContent = primerError ? "" : "Sesión iniciada correctamente.";
-
-      console.log("todo ha ido bien");
-      
-      // Si todo ha ido bien, se reproduce el audio.
-      audioExito.play();
-    } else { // PROBAR SI FUNCIONA
-      audioFallido.play();
     }
 
     if (primerError) {
+      audioFallido.play();
       primerError.focus();
+    } else {
+      audioExito.play();
     }
 
   });
