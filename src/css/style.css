@@ -504,10 +504,17 @@
   background-color: #f7f1ec;
   color: #231a1d;
 }
-.biblioteca-item__portada > img {
+.biblioteca-item__portada > img,
+.biblioteca-item__portada > picture {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+}
+.biblioteca-item__portada > img,
+.biblioteca-item__portada > picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
 }
 .biblioteca-item__portada--crear {
   border: 1px solid #e3d9d2;
