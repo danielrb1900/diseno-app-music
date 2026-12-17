@@ -25,19 +25,29 @@
 #### Vídeos
 ![alt text](src/media-bruto/img/para-no-optimizar/img/testing/brave-escritorio-vid.png)
 
-## 2. Chrome
+## 2. Firefox
 
 ### Dispositivo Móvil
 
 #### Imágenes
-![alt text](src/media-bruto/img/para-no-optimizar/img/testing/chrome-movil-5g.png)
+![alt text](src/media-bruto/img/para-no-optimizar/img/testing/firefox-movil-img.png)
 
+#### Audios
+(En móvil no se pueden cargar los audios, ya que estos no tienen formulario)
 
+#### Vídeos
+![alt text](src/media-bruto/img/para-no-optimizar/img/testing/firefox-movil-video.png)
 
 ### Escritorio
 
-#### 5G
-![alt text](src/media-bruto/img/para-no-optimizar/img/testing/chrome-escritorio-5g.png)
+#### Imágenes
+![alt text](src/media-bruto/img/para-no-optimizar/img/testing/firefox-escritorio-img.png)
+
+#### Audios
+![alt text](src/media-bruto/img/para-no-optimizar/img/testing/firefox-escritorio-audio.png)
+
+#### Vídeos
+![alt text](src/media-bruto/img/para-no-optimizar/img/testing/firefox-escritorio-video.png)
 
 
 
